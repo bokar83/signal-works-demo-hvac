@@ -37,3 +37,6 @@
 [submodule "websites/humanatwork-site"]
 	path = websites/humanatwork-site
 	url = https://github.com/bokar83/humanatwork-site.git
+[submodule "apps/veillee-app"]
+	path = apps/veillee-app
+	url = https://github.com/bokar83/veillee-app.git
